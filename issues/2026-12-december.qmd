@@ -126,6 +126,13 @@ Incentivizing Collaborative and Open Research (ICOR) is hosting a webinar on VIT
 [Register](https://incentivizingopen.org/2026/11/vitl-framework-and-convergence-community-discussion/){.button .secondary}
 :::
 
+::: {.event date="2026-12-15" time="8 a.m. PCT" location="Online"}
+### A mental-health crisis and a replication crisis
+Shinichi Nakagawa (University of Alberta) argues in a [PCI webinar](https://peercommunityin.org/pci-webinar-series/) that the isolation hurting researchers' wellbeing also makes unreliable science more likely, and that collaborative, open science can help with both.
+
+[Register](https://univ-cotedazur.zoom.us/meeting/register/dwpQ-SEfR8yzggH8IwCfRw#/registration){.button .secondary}
+:::
+
 <!--- Maybe launch the first open scholar highlight on Radical Access?
 ## Community spotlight
 
@@ -142,8 +149,9 @@ A sentence about their work.
 
 - [OS in the research life cycle](https://www.sfu.ca/research/researcher-resources/further-my-research/open-scholarship.html): we have included on our website an extensive list of resources, infrastructure information and support guides to help you navigate open scholarship practices at SFU.
 - [The Sharing Shift](https://sharingshift.okfn.org/): the Open Knowledge Foundation and [CNRS](https://cis.cnrs.fr/) have launched a project to keep the digital commons open without leaving them open to extraction by AI. Through new licences, governance models and legal strategies, it aims to give people who share data and knowledge real control over how it’s used.
-- [Canada Meta-Moment report 2026](https://meta-moment.researchonresearch.org/countries/canada#evidence): A new RoRI Meta-Moment case study from CIHR and SSHRC finds Canadian research-on-research is active and well connected internationally, but still runs on informal coordination and fragmented data, with no national strategy. 
 - [Creative Commons + UC Berkeley AI Sentiment Survey](https://berkeley.qualtrics.com/jfe/form/SV_2c16kTIHnhvENRY): Do you share your research or data under Creative Commons licenses? Creative Commons and UC Berkeley researchers want to hear how open researchers feel about AI training on openly licensed work, web scraping, and whether CC licenses still fit an AI-driven world. The confidential survey takes about 10 minutes.
+- [Open Hardware retro on 5 years of UNESCO’s Open Science Recommendation](https://opensciencehardware.org/2026/11/celebrating-five-years-of-unescos-open-science-recommendation/): In 2021, UNESCO Member States adopted a shared framework for making science more open, accessible and inclusive, with open hardware recognized as a core pillar. This blog post from the Open Science Hardware Foundation shares insights on the progress that was made, the challenges that remain, and what comes next.
+- [PKP looks back on 2026](https://pkp.sfu.ca/2026/11/24/2026-event-recap/): SFU's Public Knowledge Project recaps its 2026 events, from its first virtual sprint and the Warsaw Sprint to OJS 3.5 upgrade webinars with Crossref and talks at conferences worldwide.
 
 ## See you in 2027! ❄️
 
