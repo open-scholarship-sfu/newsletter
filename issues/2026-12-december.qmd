@@ -1,0 +1,143 @@
+---
+title: "End-of-year reflections and looking ahead"
+# subtitle: ""
+date: 2026-12-04  # change to the send date
+preheader: "What our community have accomplished in 2026, what are our plans for 2027 and how you can get involved."
+---
+
+Hello, community! 🎄
+
+How is it December already? [By this time last year](https://secure.campaigner.com/CSB/Public/archive.aspx?args=Nzk2Njc3NDc%3d&acc=NzcwMzg0) we were sharing some of our very first activities and the first blog post we wrote with the Knowledge Mobilization Hub. One year later, we have participated in many institutional, national, and international events, launched our Open Scholarship Champions program, revamped our website, and created a lot of resources. Most importantly, we are becoming more mindful of our community’s needs and desires and of the institutional infrastructure that supports open scholarship practices, and we are learning together how to advocate for the culture change we want to see. And we are so, so happy that you’re sticking with us!
+
+Happy reading!
+
+::: {.feature image="os-glass_vase-dec-2026.jpg" alt="A large glass vase on a cracked gray hardstone ledge displays a vibrant profusion of cultivated and field flowers, as well as the branches of stone fruit and berries – in all about twenty species of flowers, six different fruits, and sixteen distinct insects are represented." link="https://www.getty.edu/art/collection/object/29Y70F" caption="Jan Davidsz. de Heem (Dutch, 1606 - 1684) Glass Vase with Flowers and Fruit, about 1673–1674 Oil on canvas Unframed: 87.3 × 67.2 cm (34 3/8 × 26 7/16 in.) The J. Paul Getty Museum, Los Angeles, 2026.10. CC0."}
+
+:::
+
+## This newsletter is now open
+
+
+#### Made in the open, with you
+
+This newsletter is now written, reviewed and published openly on GitHub, the
+same way we encourage open research. Every issue's source, its review and
+what was sent are public, and anyone can reuse the template under a CC BY 4.0
+licence.
+
+**Have news to share?** An event, a project, a funding call or a resource:
+tell us through a short online form, and we'll consider it for an upcoming
+issue. Submissions are public, so only share what can be published. You'll
+need a free GitHub account; if you'd rather not do it through GitHub, email us at
+[open_scholarship@sfu.ca](mailto:open_scholarship@sfu.ca).
+
+[Share your news](https://github.com/open-scholarship-sfu/newsletter/issues/new/choose){.button}
+[See how it's made](https://github.com/open-scholarship-sfu/newsletter){.button .secondary}
+
+
+## Celebrating Open Education at SFU
+
+On November 10th we gathered at the Burnaby Library for a lunch to celebrate those using, producing, sharing or just curious about open educational resources and practices. We heard from [Evan Acettolla](https://www.sfu.ca/bog/board/eaccettola.html) (Department of Sociology and Anthropology) about engaging students in producing open educational resources, from [Juan Pablo Alperin](https://www.sfu.ca/siat/people/adjunct-faculty/Juan-Pablo-Alperin.html) (Faculty of Communication, Art and Technology) about how his experience in the back-end of open publishing shaped his career and teaching practices, from [Stephanie Bertels](https://www.sfu.ca/beedie/contact-us/faculty-staff-directory/profile.html?name=StephanieBertels) (Beedie School of Business) about the open educational products that have been used to improve companies' sustainability strategies, and from Jessica Lamb (Criminology / Simon Fraser Student Society) about the impacts of textbooks costs on students' education and how open resources can mitigate that. The event was co-organized with the [Open Education Community of Practice](https://canvas.sfu.ca/enroll/3H3PHW).
+
+We congratulate and appreciate all the open education champions in our community! Thank you! ♥️
+
+[Read the story](https://www.lib.sfu.ca/help/publish/scholarly-publishing/radical-access/open-education-celebration){.button}
+
+## Rediscovering the forgotten heatwave of 1941
+
+A new open-access study from the [School of Environmental Science](https://www.sfu.ca/evsc.html) compares the 2021 heat dome with its little-known 1941 twin, combining 80-year-old newspaper reports with public datasets from Environment and Climate Change Canada, Fisheries and Oceans Canada and Statistics Canada. All code is openly shared on Zenodo, so anyone can reproduce the analysis. The study was covered in the national and international press, contributing to the debate around preparedness for environmental phenomena like these. This is a great example of openness percolating many stages of the research life cycle: it uses open data, it produces and shares open code and it [communicates with the media](https://www.cbc.ca/news/canada/british-columbia/b-c-heat-dome-historical-research-death-toll-9.7421667). Congratulations to the team!
+
+[Read the study](https://www.nature.com/articles/s43247-026-04055-0){.button}
+[Read the story on SFU News](https://www.sfu.ca/sfunews/stories/2026/11/Old-man-humidity-in-league-with-heat-demons-How-historic-BC-heat-wave-offer-lessons.html?cmp=1){.button .secondary}
+
+## We've been busy!
+
+::: {.wrap image="os_newsletter-dec-2026-tosi_at_cosc2026.jpg" caption="TOSI Alliance members at the 2nd Canadian Open Science Conference in Ottawa, ON." credit="Cleo Hendrickson, 2026." side="left" width=310}
+### 2nd Canadian Open Science Conference
+
+In October, SFU joined a wider Canadian community on the [2nd Canadian Open Science Conference](https://carn-recar.ca/2nd-canadian-open-science-conference/) in Ottawa, ON. Our community shared insights about the intersections between AI and Open Scholarship and [our strategy to map SFU's resources and infrastructure to support open scholarship practices](https://doi.org/10.5281/zenodo.24179638). Together with the TOSI Alliance, we presented results of two of our working groups: one about [community-led neuroimaging data sharing](https://zenodo.org/records/24201114) and another about [training resources for neuro open science](https://zenodo.org/records/24204099) ([check out all other TOSI presentations here](https://zenodo.org/communities/tosialliance)).
+:::
+
+::: two-col
+::: {.col}
+### SFU OS Initiative shares insights at TOSI Open Science In Action Symposium
+
+Kelly Shen, project lead and INN director of operations, was a part of a panel titled "Building an Open Science Ecosystem: What Institutions Need Next" where she shared insights on how neuroscience institutions can create conditions for data sharing so that open science workflows are normalized and routine. Discussions touched on digital infrastructure, data governance, and federated solutions to data sharing. [The event](https://event.fourwaves.com/osia2026) happened on November 2nd, in Montreal, QC.
+
+
+:::
+
+:::{.col}
+### SORTEE Conference 2026
+
+We were also present at the 2026 edition of the global and online conference of the [Society for Open, Reliable, and Transparent Ecology and Evolutionary Biology (SORTEE)](https://sortee.org/). Our community manager Gracielle Higino hosted an unconference where she provoked participants to think about how and if we could use metrics and concepts from Ecology and Evolution theory to understand and evaluate open scholarship practices. [Materials are openly published](https://doi.org/10.5281/zenodo.24183615) and can be reused under CC-BY license.
+:::
+:::
+
+
+::: highlight
+### Open calls for proposals
+* [**Submit to Metascience 2027 by December 4th**](https://event.fourwaves.com/metascience2027/pages/adcdef89-0cd9-4500-84d7-ff99f5d2c297): [Metascience 2027](https://metascience.info/) is accepting proposals for Talks, Posters, and Panel Sessions.
+
+* [**Submit to FORCE2027 by December 27th**](https://forms.gle/YAsh5jmTGFYjmZtN8): The [next edition in Mexico City](https://mx.force11.org/) will host sessions that explore the future of research communication in the age of AI. 
+:::
+
+### Help shape what we do next year 💬
+::: {.wrap image="https://images.unsplash.com/photo-1613963931023-5dc59437c8a6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="..." link="https://unsplash.com/photos/banner-reading-we-hear-you-vVSleEYPSGY" credit="Photo by Jon Tyson on Unsplash."}
+
+Workshops, lunch and learns, seminars, this newsletter: we want to know what’s working for you and what you’d like more of. The survey takes about 2 minutes, its anonymous, and every answer gets read.
+
+[Take the survey](https://app.formbricks.com/s/cmwdxv2u6gj0301ubg0tj7zxl?source=newsletter){.button}
+:::
+
+
+## Upcoming events {.tinted}
+
+::: {.event date="2026-12-02" time="11:00 a.m. to 2:30 p.m." place="Burnaby, Bennett Library, Rm 7010, Research Commons"}
+### Processing and cleaning data with R
+
+This in-person workshop for intermediate R users will show you how to import data from external files and locations, and how to prepare this data for subsequent statistical analyses. 
+
+[Register](https://www.lib.sfu.ca/about/reach-us/news-events/workshops/calendar/2026/12){.button .secondary}
+:::
+
+::: {.event date="2026-12-08" time="9 a.m. PCT" place="Online"}
+### VIT^L Framework and Convergence Community Discussion
+
+Incentivizing Collaborative and Open Research (ICOR) is hosting a webinar on VIT^L, a new framework for verifiable, reusable research, and on how it will be developed further at the [Convergence](https://www.convergescience.org/) conference in Montreal next June. Everyone interested in open science and how we improve the way we share research is welcome.
+
+[Register](https://incentivizingopen.org/2026/11/vitl-framework-and-convergence-community-discussion/){.button .secondary}
+:::
+
+::: {.event date="2026-12-08" time="11 a.m. PCT" location="Online"}
+### Setting up a New Reproducible Research Project
+
+This session from the McMaster University will explore what reproducibility and replicability are, why they matter, and what it means to call your research reproducible.
+
+[Register](https://libcal.mcmaster.ca/event/4053788){.button .secondary}
+:::
+
+::: {.event date="2026-12-15" time="8 a.m. PCT" location="Online"}
+### A mental-health crisis and a replication crisis
+Shinichi Nakagawa (University of Alberta) argues in a [PCI webinar](https://peercommunityin.org/pci-webinar-series/) that the isolation hurting researchers' wellbeing also makes unreliable science more likely, and that collaborative, open science can help with both.
+
+[Register](https://univ-cotedazur.zoom.us/meeting/register/dwpQ-SEfR8yzggH8IwCfRw#/registration){.button .secondary}
+:::
+
+## Other readings and resources
+
+- [OS in the research life cycle](https://www.sfu.ca/research/researcher-resources/further-my-research/open-scholarship.html): we have included on our website an extensive list of resources, infrastructure information and support guides to help you navigate open scholarship practices at SFU.
+- [The Sharing Shift](https://sharingshift.okfn.org/): the Open Knowledge Foundation and [CNRS](https://cis.cnrs.fr/) have launched a project to keep the digital commons open without leaving them open to extraction by AI. Through new licences, governance models and legal strategies, it aims to give people who share data and knowledge real control over how it’s used.
+- [Creative Commons + UC Berkeley AI Sentiment Survey](https://berkeley.qualtrics.com/jfe/form/SV_2c16kTIHnhvENRY): Do you share your research or data under Creative Commons licenses? Creative Commons and UC Berkeley researchers want to hear how open researchers feel about AI training on openly licensed work, web scraping, and whether CC licenses still fit an AI-driven world. The confidential survey takes about 10 minutes.
+- [Open Hardware retro on 5 years of UNESCO’s Open Science Recommendation](https://opensciencehardware.org/2026/11/celebrating-five-years-of-unescos-open-science-recommendation/): In 2021, UNESCO Member States adopted a shared framework for making science more open, accessible and inclusive, with open hardware recognized as a core pillar. This blog post from the Open Science Hardware Foundation shares insights on the progress that was made, the challenges that remain, and what comes next.
+- [PKP looks back on 2026](https://pkp.sfu.ca/2026/11/24/2026-event-recap/): SFU's Public Knowledge Project recaps its 2026 events, from its first virtual sprint and the Warsaw Sprint to OJS 3.5 upgrade webinars with Crossref and talks at conferences worldwide.
+
+## See you in 2027! ❄️
+
+That's it for this month! We hope you enjoy a cozy holiday break and that you feel the joy of the shared commons in your heart.
+
+We are preparing a lot of new things for the next term, including focus groups where you'll get to help us stress-test our support system for each stage of the research life cycle. We're also excited to see what our Open Scholarship Champions will do next, the events that'll come up in the summer, the wrapping up and sharing the lessons we're learning in the [Seeds to Systems](https://we-are-ols.org/seeds-to-systems/) program... So much to look forward to! [Get in touch with us](mailto:open_scholarship@sfu.ca) if you want to get involved!
+
+We deeply appreciate your engagement with our community throughout 2026 and we look forward to collaborating with you in 2027! Every click on this newsletter and every message we get tell us that we're on the right track to a more inclusive, transparent and responsible research culture at SFU.
+
+See you in January!

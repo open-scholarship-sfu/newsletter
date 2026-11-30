@@ -68,6 +68,8 @@ newsletter:
         url: "https://www.sfu.ca/research/research-impact/performance-excellence/open-science/open-science-principles.html"
       - label: "Join the mailing list"
         url: "https://secure.campaigner.com/CSB/Public/Form.aspx?fid=1882702&ac=gifk"
+      - label: "Contribute to the next issue"
+        url: "https://github.com/open-scholarship-sfu/newsletter/issues/new/choose"
     land-acknowledgement: >-
       Simon Fraser University respectfully acknowledges the xʷməθkʷəy̓əm
       (Musqueam), Sḵwx̱wú7mesh Úxwumixw (Squamish), səlilwətaɬ (Tsleil-Waututh),
@@ -79,4 +81,4 @@ newsletter:
     # raw-html: '<p style="margin:0; font-size:12px; color:#B7CBCF;">UNSUBSCRIBE TAG HERE</p>'
 
   # Small text under the email card. Markdown allowed.
-  below-footer: "You're receiving this because you subscribed to Open Scholarship updates at SFU."
+  # below-footer: "You're receiving this because you subscribed to Open Scholarship updates at SFU."
