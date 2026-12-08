@@ -1,8 +1,8 @@
 ---
-title: "Issue headline"
-subtitle: "One sentence on what's inside."
-date: 2027-01-01  # change to the send date
-preheader: "Inbox preview text, about 90 characters."
+title: "Welcome, 2027! ❅"
+subtitle: "Our calendars are already full and we can't wait to see you around!"
+date: 2027-01-04  # change to the send date
+preheader: "Plans and launches for the year."
 ---
 
 Hi everyone,
@@ -13,56 +13,101 @@ Sign-off
 
 ## Featured story
 
-::: {.feature image="images/feature.png" alt="Describe the image" link="https://..."}
-### Story title
+::: {.feature image="" alt="Describe the image" link="https://..."}
+:::
 
-Two or three sentences.
+### Save the Date: GEAR Up for Graduate Research
+::: {.feature image="os_newsletter-jan-2027-gearup.png" alt="Describe the image" link="https://..."}
 
-[Read the story](https://...){.button}
+The Faculty of Environment's 3rd annual GEAR Up for Graduate Research symposium will happen on March 10th, 2027, at the Halpern Centre, Burnaby Campus. The Open Scholarship Initiative will be involved helping to include Open topics all over the program, helping students to highlight their open practices in their presentations, and we'll also have a booth to share resources, talk Openness and play games. Do you have any ideas on how to promote our Open Scholarship principles in events like that? Send us a message at open_scholarship@sfu.ca!
+
+[Keep tabs](https://www.sfu.ca/fenv/events/graduate-research-day.html){.button}
+:::
+
+### Help shape what we do in 2027 💬
+::: {.wrap image="https://images.unsplash.com/photo-1613963931023-5dc59437c8a6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="..." link="https://unsplash.com/photos/banner-reading-we-hear-you-vVSleEYPSGY" credit="Photo by Jon Tyson on Unsplash."}
+
+Workshops, lunch and learns, seminars, this newsletter: we want to know what’s working for you and what you’d like more of. The survey takes about 2 minutes, its anonymous, and every answer gets read.
+
+[Take the survey](https://app.formbricks.com/s/cmwdxv2u6gj0301ubg0tj7zxl?source=newsletter){.button}
 :::
 
 ## Upcoming events {.tinted}
 
-::: {.event date="2026-12-10" time="10:00 to 11:00 a.m." place="Online"}
-### Event title
+::: {.event date="January 25-29, 2027" place="Online"}
+### Love Methods Week 2027
 
-One or two sentences.
+18 online and free events about all things related to reproducible methods, between January 25 and 29.
 
-[Register](https://...){.button .secondary}
+[Register](https://excelscior.uc.pt/love-methods-week-2027/){.button .secondary}
+:::
+
+
+## CER in STEM handbook
+
+SFU's Community-Engaged Research Initiative (CERi) has released CER in STEM, a handbook by Cassidy Acheson, Dr. Kari Grain, and Dr. Poh Tan, created with SFU's Knowledge Mobilization Hub and STEMedge Academy. It's a beginner-friendly introduction for STEM students and researchers. Rather than a rigid how-to manual, it helps readers weigh whether a community-engaged approach suits their own work. Inside you'll find a look at common tensions and misconceptions about CER in STEM, core ethical principles, a readiness self-assessment chart, practical first steps for starting a project, and real examples from STEM research.
+
+[Read more](https://www.sfu.ca/ceri/publications1/handbooks---toolkits/CER-in-STEM.html){.button}
+[Download the book](https://www.sfu.ca/content/dam/sfu/ceri/images/Archive/Publications/CER_in_STEM_HANDBOOK.pdf){.button .secondary}
+
+## NIH soon to require sharing of research results through preprints
+
+::: {.wrap image="os_newsletter-jan-2027-printed_paper_hole.jpg" alt="A group of people standing, seen through a circular hole composed of printed paper extracts." credit="Photo by rainathan on Unsplash. 2022." side="left" width=300}
+
+NIH-funded researchers could soon be required to post their manuscripts as preprints. The agency [announced the proposal](https://www.nih.gov/about-nih/nih-director/statements/nih-directors-statement-nih-support-preprints) in early December, and open scholarship advocates [celebrated it](https://asapbio.org/u-s-national-institutes-of-health-nih-announces-proposed-preprint-policy/). On this side of the border, the [new Tri-Agency open access policy](https://ised-isde.canada.ca/site/science/en/interagency-research-funding/policies-and-guidelines/open-access/tri-agency-open-access-policy-publications-2026) now applies to grants awarded on or after January 1, 2027. It requires immediate, embargo-free deposit of either the Accepted Manuscript or the Version of Record under an open license (technically excluding preprints), and it does not apply to student and postdoctoral awards and fellowships.
 :::
 
 ## Opportunities
 
 ::: highlight
-#### Deadline or call
+#### Call for talks and community sessions proposals for Convergence
 
-Details. **Apply by date.**
+"How can we make research easier for both people and machines to share, connect, verify, and build upon?"
+If you have an opinion on this, consider submitting a proposal for a talk or community session to be hosted at Convergence in Montreal, on June 16-18. [**Apply by January 31, 2027.**](https://www.convergescience.org/cfp)
+
+---
+
+#### Engage! awards USD 1k for engaged science conversations
+
+[SciOS](https://www.scios.tech/) has an open call for submissions for its Engage! prize. To enter, you need to ask anyone who does not hold a PhD one question: "If you and your community had a seat at the table that decides what research gets done, what would you want studied, and how would you want to take part once the research begins?". 
+[**Apply by January 15, 2027.**](https://www.scios.tech/engage)
+
+---
+
+#### Call for Contributions - Edinburgh Open Research Conference 2027
+In the 2027 edition of the Edinburgh Open Research Conference they are looking for talks and poster proposals within the theme "Open Research Futures". The Conference will take place on June 17th, at the University of Edinburgh.
+[**Apply by January 15, 2027.**](https://library.ed.ac.uk/research-support/eorc2027)
+
+---
+
+#### Open Science Hardware Foundation Awards
+![](https://i0.wp.com/opensciencehardware.org/wp-content/uploads/2026/11/oshf-awards-logo-wide-text-trophy-1-scaled.jpg)
+The Open Hardware Foundation is accepting nominations for its first award, recognizing individuals, projects and organizations, both for-profit and not-for-profit, with outstanding work in building, sharing and maintaining open science hardware.
+
+Each category winner will receive a trophy, USD $500 prize and promotion through OSHF’s website, communication channels, and events. The Awards Committee may also grant Special Mentions to recognize other outstanding nominations.
+[**Nominate by January 31, 2027.**](https://opensciencehardware.org/2026/12/announcing-the-open-science-hardware-foundation-awards/)
+
 :::
 
 ::: two-col
-::: {.col image="images/card-1.png" alt="..." link="https://..."}
-#### Item one
-
-Short description. [Link](https://...)
+::: {.col}
+#### Canada's metascience landscape
+A new RoRI Meta-Moment case study from CIHR and SSHRC finds Canadian research-on-research is active and well connected internationally, but still runs on informal coordination and fragmented data, with no national strategy.
+[Read more](https://meta-moment.researchonresearch.org/countries/canada#evidence)
 :::
 
-::: {.col image="images/card-2.png" alt="..." link="https://..."}
-#### Item two
+::: {.col}
+#### Publishing your research: Great places to start with publishing
 
-Short description. [Link](https://...)
+In this new post of the Publishing your research series of posts from the Radical Access blog, Alison Moore, Digital Scholarship Librarian & Digital Publishing Librarian, walks us through options for your first publication. [Read it here](https://www.lib.sfu.ca/help/publish/scholarly-publishing/radical-access/publishing-your-research-getting-started)
 :::
 :::
 
-## Community spotlight
-
-::: {.spotlight image="images/spotlight.png" alt="Portrait of ..."}
-#### Name, department
-
-> "Quote."
-
-A sentence about their work.
-:::
 
 ## Resources
 
-- [Resource](https://...): what it's for
+- [Want a Better Scholarly Communication System? Rethink Preprints](https://katinamagazine.org/content/article/open-knowledge/2026/better-scholarly-communication-system-rethink-preprints): From Katina Magazine, this article authored by Bodo Stern and Michele Avissar-Whiting questions the status of preprints and their role in the peer review process. "For too long, researchers and institutions in the life sciences have treated preprints as preliminary offerings that require validation from journals. What if we treated them instead as the primary record of scientific work?"
+
+---
+
+That's it for this month! We'll be back in February with more news and updates about our community. If you want to contribute content to this newsletter, [fill in this form](https://github.com/open-scholarship-sfu/newsletter/issues/new?template=0-share-news.yml) (GitHub account required) or [send us an email](mailto:open_scholarship@sfu.ca).
