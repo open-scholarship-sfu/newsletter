@@ -5,21 +5,22 @@ date: 2027-01-04  # change to the send date
 preheader: "Plans and launches for the year."
 ---
 
-Hi everyone,
-
-Short intro note.
-
-Sign-off
-
-## Featured story
-
-::: {.feature image="" alt="Describe the image" link="https://..."}
+::: {.feature image="os_newsletter-jan-2027-winter_mallard.jpg" alt="A snow-dusted mallard flies with wings outstretched against a blurred winter background." credit="Bert de Tilly, CC BY-SA 4.0, via Wikimedia Commons."}
 :::
 
-### Save the Date: GEAR Up for Graduate Research
+We truly hope you all had a warm and restful winter break, because 2027 is starting off with A LOT of events and planning! The open-licensed art work of this month is inspired by that: we're *flying* right into the new year, propelled by all the community engagement we had last year. 🦆
+
+If you have news, a project, or a question you'd like us to
+feature on the newsletter, write to us at 
+[open_scholarship@sfu.ca](mailto:open_scholarship@sfu.ca) or [open an issue on our GitHub repository](https://github.com/open-scholarship-sfu/newsletter/issues/new?template=0-share-news.yml). Also, [please take 2 minutes to let us know how we're doing and what you want us to promote this year](https://app.formbricks.com/s/cmwdxv2u6gj0301ubg0tj7zxl?source=newsletter).
+
+Happy reading!
+
+
+## Save the Date: GEAR Up for Graduate Research
 ::: {.feature image="os_newsletter-jan-2027-gearup.png" alt="Describe the image" link="https://..."}
 
-The Faculty of Environment's 3rd annual GEAR Up for Graduate Research symposium will happen on March 10th, 2027, at the Halpern Centre, Burnaby Campus. The Open Scholarship Initiative will be involved helping to include Open topics all over the program, helping students to highlight their open practices in their presentations, and we'll also have a booth to share resources, talk Openness and play games. Do you have any ideas on how to promote our Open Scholarship principles in events like that? Send us a message at open_scholarship@sfu.ca!
+The Faculty of Environment's third annual GEAR Up for Graduate Research symposium takes place Wednesday, March 10, 2027, at the Halpern Centre on SFU's Burnaby campus. The Open Scholarship Initiative is excited to be involved: we'll help weave open topics throughout the program and support students in highlighting their open practices in their presentations. Stop by our booth to pick up resources, chat about open scholarship, and play some games!
 
 [Keep tabs](https://www.sfu.ca/fenv/events/graduate-research-day.html){.button}
 :::
@@ -32,23 +33,29 @@ Workshops, lunch and learns, seminars, this newsletter: we want to know what’s
 [Take the survey](https://app.formbricks.com/s/cmwdxv2u6gj0301ubg0tj7zxl?source=newsletter){.button}
 :::
 
-## Upcoming events {.tinted}
-
-::: {.event date="January 25-29, 2027" place="Online"}
-### Love Methods Week 2027
-
-18 online and free events about all things related to reproducible methods, between January 25 and 29.
-
-[Register](https://excelscior.uc.pt/love-methods-week-2027/){.button .secondary}
-:::
-
 
 ## CER in STEM handbook
 
-SFU's Community-Engaged Research Initiative (CERi) has released CER in STEM, a handbook by Cassidy Acheson, Dr. Kari Grain, and Dr. Poh Tan, created with SFU's Knowledge Mobilization Hub and STEMedge Academy. It's a beginner-friendly introduction for STEM students and researchers. Rather than a rigid how-to manual, it helps readers weigh whether a community-engaged approach suits their own work. Inside you'll find a look at common tensions and misconceptions about CER in STEM, core ethical principles, a readiness self-assessment chart, practical first steps for starting a project, and real examples from STEM research.
+SFU's Community-Engaged Research Initiative (CERi) has released a handbook to help readers weigh whether a community-engaged approach suits their own work. Inside you'll find a look at common tensions and misconceptions about CER in STEM, core ethical principles, a readiness self-assessment chart, practical first steps for starting a project, and real examples from STEM research. The book is authored by Cassidy Acheson, Dr. Kari Grain, and Dr. Poh Tan, created with SFU's Knowledge Mobilization Hub and STEMedge Academy.
 
 [Read more](https://www.sfu.ca/ceri/publications1/handbooks---toolkits/CER-in-STEM.html){.button}
 [Download the book](https://www.sfu.ca/content/dam/sfu/ceri/images/Archive/Publications/CER_in_STEM_HANDBOOK.pdf){.button .secondary}
+
+
+::: two-col
+::: {.col}
+#### Canada's metascience landscape
+A new RoRI Meta-Moment case study from CIHR and SSHRC finds Canadian research-on-research is active and well connected internationally, but still runs on informal coordination and fragmented data, with no national strategy.
+[Read more](https://meta-moment.researchonresearch.org/countries/canada#evidence)
+:::
+
+::: {.col}
+#### Publishing your research: Great places to start with publishing
+
+In this new post of the "Publishing your research" series of posts from the Radical Access blog, Alison Moore, Digital Scholarship Librarian & Digital Publishing Librarian, walks us through options for your first publication. [Read it here](https://www.lib.sfu.ca/help/publish/scholarly-publishing/radical-access/publishing-your-research-getting-started)
+:::
+:::
+
 
 ## NIH soon to require sharing of research results through preprints
 
@@ -60,12 +67,6 @@ NIH-funded researchers could soon be required to post their manuscripts as prepr
 ## Opportunities
 
 ::: highlight
-#### Call for talks and community sessions proposals for Convergence
-
-"How can we make research easier for both people and machines to share, connect, verify, and build upon?"
-If you have an opinion on this, consider submitting a proposal for a talk or community session to be hosted at Convergence in Montreal, on June 16-18. [**Apply by January 31, 2027.**](https://www.convergescience.org/cfp)
-
----
 
 #### Engage! awards USD 1k for engaged science conversations
 
@@ -87,27 +88,49 @@ The Open Hardware Foundation is accepting nominations for its first award, recog
 Each category winner will receive a trophy, USD $500 prize and promotion through OSHF’s website, communication channels, and events. The Awards Committee may also grant Special Mentions to recognize other outstanding nominations.
 [**Nominate by January 31, 2027.**](https://opensciencehardware.org/2026/12/announcing-the-open-science-hardware-foundation-awards/)
 
+---
+
+#### Call for talks and community sessions proposals for Convergence
+
+"How can we make research easier for both people and machines to share, connect, verify, and build upon?"
+If you have an opinion on this, consider submitting a proposal for a talk or community session to be hosted at Convergence in Montreal, on June 16-18. [**Apply by January 31, 2027.**](https://www.convergescience.org/cfp)
+
 :::
 
-::: two-col
-::: {.col}
-#### Canada's metascience landscape
-A new RoRI Meta-Moment case study from CIHR and SSHRC finds Canadian research-on-research is active and well connected internationally, but still runs on informal coordination and fragmented data, with no national strategy.
-[Read more](https://meta-moment.researchonresearch.org/countries/canada#evidence)
+
+## Upcoming events {.tinted}
+::: {.event date="2027-01-23" time="10:30am to 4:30pm" place="Burnaby, Bennett Library, Rm 7010, Research Commons"}
+### Introduction to R (3-day workshop)
+
+**This is a 3-day in-person workshop - three Saturdays in a row (January 23, 30 and February 6, 2027)**
+
+[R](https://cran.r-project.org/) is an open-source, widely used, and increasingly popular tool for statistical and data analyses, text mining, geospatial analysis, modelling, and a growing number of other applications. No prior knowledge is required.
+
+[Learn more and register](https://www.lib.sfu.ca/about/branches-depts/rc/software-data-dh/software/40055){.button .secondary}
 :::
 
-::: {.col}
-#### Publishing your research: Great places to start with publishing
+::: {.event date="2027-01-25" place="Online"}
+### Love Methods Week 2027
 
-In this new post of the Publishing your research series of posts from the Radical Access blog, Alison Moore, Digital Scholarship Librarian & Digital Publishing Librarian, walks us through options for your first publication. [Read it here](https://www.lib.sfu.ca/help/publish/scholarly-publishing/radical-access/publishing-your-research-getting-started)
+18 online and free events about all things related to reproducible methods, between January 25 and 29.
+
+[Learn more and register](https://excelscior.uc.pt/love-methods-week-2027/){.button .secondary}
 :::
+
+::: {.event date="2027-01-27" time="2:30pm to 3:45pm" place="Burnaby, Bennett Library, Rm 7200"}
+### Citations Made Easy: Introduction to Zotero
+
+[Zotero](https://www.zotero.org/) is an open source citation management tool that can help you quickly import, organize, share, and manage your citations and documents, as well as create correctly formatted in-text citations and bibliographies in almost any style.
+
+[Learn more and register](https://www.lib.sfu.ca/find/research-tools/40001){.button .secondary}
 :::
+
 
 
 ## Resources
 
-- [Want a Better Scholarly Communication System? Rethink Preprints](https://katinamagazine.org/content/article/open-knowledge/2026/better-scholarly-communication-system-rethink-preprints): From Katina Magazine, this article authored by Bodo Stern and Michele Avissar-Whiting questions the status of preprints and their role in the peer review process. "For too long, researchers and institutions in the life sciences have treated preprints as preliminary offerings that require validation from journals. What if we treated them instead as the primary record of scientific work?"
+- [Want a Better Scholarly Communication System? Rethink Preprints](https://katinamagazine.org/content/article/open-knowledge/2026/better-scholarly-communication-system-rethink-preprints): From Katina Magazine, this article questions the status of preprints and their role in the peer review process. "For too long, researchers and institutions in the life sciences have treated preprints as preliminary offerings that require validation from journals. What if we treated them instead as the primary record of scientific work?"
 
 ---
 
-That's it for this month! We'll be back in February with more news and updates about our community. If you want to contribute content to this newsletter, [fill in this form](https://github.com/open-scholarship-sfu/newsletter/issues/new?template=0-share-news.yml) (GitHub account required) or [send us an email](mailto:open_scholarship@sfu.ca).
+That's it for this month! We'll be back in February with more news and updates about our community. 
